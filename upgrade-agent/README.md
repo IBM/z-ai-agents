@@ -166,7 +166,7 @@ spec:
   chart:
     repository: oci://cp.icr.io/cp/ibm-watsonx-assistant-for-z
     name: upgrade-agent
-    version: "1.4.0"  # Update to the desired chart version
+    version: "1.5.2"  # Update to the desired chart version
     # Uncomment if using a private registry:
     # pullSecrets:
     #   - name: wxa4z-image-pull-secret
@@ -192,10 +192,9 @@ spec:
       
       # Cluster Configuration
       HOST_NAME: ""  # REQUIRED: Cluster endpoint
-      
       # z/OS Configuration
       PDS_NAME: ""  # REQUIRED: Partitioned Dataset Name (format: {USERNAME}.REXX)
-      
+      AGENT_ID: "" # Optional Unique identifier for the agent (if added, must match the Agent ID configured in the authorization service )
       # Add additional PTF job configuration as needed
 ```
 
